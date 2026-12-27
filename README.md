@@ -2,6 +2,14 @@
 
 A Streamlit app that translates English text into a selected language with Gemini. Only submit text that you are comfortable sending to the provider.
 
+[![CI](https://github.com/Sohail-AI-Architect/ai_translator/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/ai_translator/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/Python-155e75) ![Streamlit](https://img.shields.io/badge/Streamlit-155e75)
+
+## What to try
+
+Try a short public sentence and change the target language. The offline checks exercise configuration without sending your input to a provider.
+
+[Inspect CI runs](https://github.com/Sohail-AI-Architect/ai_translator/actions)
+
 ## Local configuration
 
 Set `GEMINI_API_KEY` in the server environment. For development, copy
